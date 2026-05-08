@@ -14,5 +14,6 @@ Este projeto foi criado para explorar as funcionalidades do Claude Code, o assis
 
 ## Recursos
 
-- [Documentação do Claude Code](https://docs.anthropic.com/claude-code)
-- [Claude API](https://docs.anthropic.com)
+- [Documentação do Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview)
+- [Claude API](https://docs.anthropic.com/en/api/getting-started)
+- [Anthropic Console](https://console.anthropic.com)
